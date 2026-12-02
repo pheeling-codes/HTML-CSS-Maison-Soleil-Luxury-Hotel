@@ -1,6 +1,6 @@
 # HTML-CSS-Maison-Soleil-Luxury-Hotel
 
-PROJECT 02 — MAISON SOLEIL
+# MAISON SOLEIL
 A Luxury Boutique Hotel in Marrakech
 
 SCENARIO
